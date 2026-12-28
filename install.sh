@@ -433,7 +433,7 @@ install_apt_packages() {
 }
 
 # mise のバージョン (Renovate で追跡するため固定文字列として記述する)
-MISE_VERSION="v2026.12.5"
+MISE_VERSION="v2026.12.15"
 
 # mise のインストール
 install_mise() {
@@ -513,7 +513,7 @@ install_mise_tools() {
     "maven"
     "ripgrep"
     "yq"
-    "github:jdx/jactionlint"
+    "github:jdx/arbitre"
     "hadolint"
     "shfmt"
     "delta"
